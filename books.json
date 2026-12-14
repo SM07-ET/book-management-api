@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Fiker Eske Mekabir",
+    "author": "Haddis Alemayehu",
+    "genre": "Fiction"
+  },
+  {
+    "id": 2,
+    "title": "Oromay",
+    "author": "Baalu Girma",
+    "genre": "Historical Fiction"
+  },
+  {
+    "id": 3,
+    "title": "Dertogada",
+    "author": "Yismake Worku",
+    "genre": "Fantasy"
+  },
+  {
+    "id": 4,
+    "title": "Beneath the Lion's Gaze",
+    "author": "Maaza Mengiste",
+    "genre": "Historical Fiction"
+  }
+]
